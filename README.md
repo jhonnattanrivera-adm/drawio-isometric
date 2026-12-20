@@ -1,5 +1,30 @@
 # draw.io
 
+## Modified fork: isometric view
+
+![Example diagram in isometric view](docs/isometric-view-example.png)
+
+This fork adds an Isometric option below Grid in the View menu and in the
+Diagram panel's View section. To enable it, open **View** in the top menu and
+select **Isometric** below **Grid**. It switches the grid and connector routing
+to an isometric presentation without changing the saved
+geometry or connector styles. The isometric grid highlights groups of four
+by four cells and adds missing cardinal connection points. While creating a
+connection in isometric mode, larger markers make the available points easier
+to select instead of automatically pinning to the outline. Self-loop connectors
+retain their original routing. The mode is a temporary view setting and must be enabled again after
+reloading. Grid snapping remains the original rectangular snapping; this is
+not a 3D editor.
+
+To try the web editor locally, run from this directory:
+
+```powershell
+python -m http.server 8000 --bind 127.0.0.1 --directory src\main\webapp
+```
+
+Open `http://127.0.0.1:8000/?offline=1` in a browser. This fork is a
+modification of draw.io and is not endorsed by its owners.
+
 ## About
 
 draw.io is a configurable diagramming and whiteboarding application, jointly owned and developed by draw.io Ltd (previously named JGraph) and draw.io AG. We also run a production deployment at https://app.diagrams.net.

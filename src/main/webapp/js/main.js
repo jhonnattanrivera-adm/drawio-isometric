@@ -17,6 +17,8 @@ if (typeof AJS === 'undefined') // conf insists on pulling in this file into bat
 	}
 	else
 	{
+		// Modified: register the isometric view in development mode too.
+		registerIsometricView();
 		App.main();
 	}
 }

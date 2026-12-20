@@ -460,6 +460,8 @@ function checkAllLoaded()
 {
     if (mxScriptsLoaded && mxWinLoaded)
     {
+        // Modified: register the isometric view before constructing the editor.
+        registerIsometricView();
         App.main();				
     }
 };
