@@ -4,6 +4,9 @@
 
 ![Example diagram in isometric view](docs/isometric-view-example.png)
 
+[Try the editor online](https://jhonnattanrivera-adm.github.io/drawio-isometric/src/main/webapp/index.html?offline=1)
+(available after enabling GitHub Pages).
+
 This fork adds an Isometric option below Grid in the View menu and in the
 Diagram panel's View section. To enable it, open **View** in the top menu and
 select **Isometric** below **Grid**. It switches the grid and connector routing
@@ -15,6 +18,10 @@ to select instead of automatically pinning to the outline. Self-loop connectors
 retain their original routing. The mode is a temporary view setting and must be enabled again after
 reloading. Grid snapping remains the original rectangular snapping; this is
 not a 3D editor.
+
+To publish the editor, enable GitHub Pages in the repository settings and select
+**Deploy from a branch**, the **dev** branch, and the **/(root)** folder. The
+online link uses offline mode, so external integrations are not available.
 
 To try the web editor locally, run from this directory:
 
